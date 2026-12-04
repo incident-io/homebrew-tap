@@ -5,13 +5,13 @@
 class Inc < Formula
   desc "CLI for incident.io"
   homepage "https://incident.io/"
-  version "0.6.13"
+  version "0.6.14"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/incident-io/inc/releases/download/v0.6.13/inc_0.6.13_darwin_amd64.tar.gz"
-      sha256 "9911d109e6e38275611b18fc5b0852fe4c18bb9326378a3bbf5bec0da85bddfb"
+      url "https://github.com/incident-io/inc/releases/download/v0.6.14/inc_0.6.14_darwin_amd64.tar.gz"
+      sha256 "1417e3e5645b488b411557c21bd4889fb3a7591cca86711fc03c690c85fd8a4a"
 
       def install
         bin.install "inc"
@@ -21,8 +21,8 @@ class Inc < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/incident-io/inc/releases/download/v0.6.13/inc_0.6.13_darwin_arm64.tar.gz"
-      sha256 "ffd035b6ddd3b07d6a259ab19ebd5a4d29c6562e6b1f461f727e91f356ebff00"
+      url "https://github.com/incident-io/inc/releases/download/v0.6.14/inc_0.6.14_darwin_arm64.tar.gz"
+      sha256 "9b7805a0c7687248e92aa18656b24ead3d14f253ce8791051404f69f565af496"
 
       def install
         bin.install "inc"
@@ -35,8 +35,8 @@ class Inc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/incident-io/inc/releases/download/v0.6.13/inc_0.6.13_linux_amd64.tar.gz"
-      sha256 "d01120b115199301e3b63c2b3cfca74252334b507b623e1e540d1e991c2d802c"
+      url "https://github.com/incident-io/inc/releases/download/v0.6.14/inc_0.6.14_linux_amd64.tar.gz"
+      sha256 "d1ef4ac6745b3c30e495c2b1b8748077e7384baab75bb53126936adef9e82306"
       def install
         bin.install "inc"
         bash_completion.install "completions/inc.bash" => "inc"
@@ -45,8 +45,8 @@ class Inc < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/incident-io/inc/releases/download/v0.6.13/inc_0.6.13_linux_arm64.tar.gz"
-      sha256 "dd3d1ef6564ec2aae27d61ead3be86421d036c684ad616faa29f210d6252ef29"
+      url "https://github.com/incident-io/inc/releases/download/v0.6.14/inc_0.6.14_linux_arm64.tar.gz"
+      sha256 "ce0b7e7df1ca7fd8c07d2ccdccd9290902d83c1779719a180f6ad36b9cf35621"
       def install
         bin.install "inc"
         bash_completion.install "completions/inc.bash" => "inc"
