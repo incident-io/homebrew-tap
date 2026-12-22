@@ -5,13 +5,13 @@
 class Inc < Formula
   desc "CLI for incident.io"
   homepage "https://incident.io/"
-  version "0.7.9"
+  version "0.7.10"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/incident-io/inc/releases/download/v0.7.9/inc_0.7.9_darwin_amd64.tar.gz"
-      sha256 "1af5a9b951a944acc7dd6ba647383763269f74cc2bf1736900500c62075b1880"
+      url "https://github.com/incident-io/inc/releases/download/v0.7.10/inc_0.7.10_darwin_amd64.tar.gz"
+      sha256 "112a26811c933dedfed7b358003a8f58543a66bbaded2fa94b4ad3a19e91e1b5"
 
       def install
         bin.install "inc"
@@ -21,8 +21,8 @@ class Inc < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/incident-io/inc/releases/download/v0.7.9/inc_0.7.9_darwin_arm64.tar.gz"
-      sha256 "3295037661a722d72fd0940103c63976a931654c74a22956f1a7b04d6e3d03b0"
+      url "https://github.com/incident-io/inc/releases/download/v0.7.10/inc_0.7.10_darwin_arm64.tar.gz"
+      sha256 "4fbf03239226a712a0696f97c75c77bddf0c44de29181be67297266486e1fee5"
 
       def install
         bin.install "inc"
@@ -35,8 +35,8 @@ class Inc < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/incident-io/inc/releases/download/v0.7.9/inc_0.7.9_linux_amd64.tar.gz"
-      sha256 "1e0b0b0e504f1b3f28a13392cc2ad611c8489939cefb6a2cae0cad188f424b88"
+      url "https://github.com/incident-io/inc/releases/download/v0.7.10/inc_0.7.10_linux_amd64.tar.gz"
+      sha256 "7d752f041c1e05be8fd32d885514877ecd58c8957af2bfd76644d36f46d206df"
       def install
         bin.install "inc"
         bash_completion.install "completions/inc.bash" => "inc"
@@ -45,8 +45,8 @@ class Inc < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/incident-io/inc/releases/download/v0.7.9/inc_0.7.9_linux_arm64.tar.gz"
-      sha256 "667a103f539218b701b61d2b22997b79a42bae8512b1a007f79340afd589794d"
+      url "https://github.com/incident-io/inc/releases/download/v0.7.10/inc_0.7.10_linux_arm64.tar.gz"
+      sha256 "2ef8269aaaf5c8c7a7ba02ee89b77d6e6abf3c3b7f1874f3320341ac233a6ab5"
       def install
         bin.install "inc"
         bash_completion.install "completions/inc.bash" => "inc"
